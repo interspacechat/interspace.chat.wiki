@@ -1,11 +1,15 @@
 Welcome to interspace.chat, a virtual "hub" for online collaborative events combining video conferencing, textchat, livestreams, event schedule, and other features. Interspace.chat currently only supports laptop and desktop browsers, and some tablet devices. There is only limited mobile device support at this time.
 
+***
+
 **Browser requirements**
 
 For the best experience, we suggest Chrome or Safari (Firefox not supported) with the following settings:
 -access to your microphone and your camera for participation in jitsi videoconferencing.
 -disable pop-up blockers and shields
 -javascript enabled.
+
+***
 
 **Privacy**
 
@@ -16,6 +20,8 @@ Interspace does not track or log your usage. Please be advised however that usin
 **Feature Navigation**
 
 Use either the graphic elements or the sitemap in the sidebar to select the features you want to use. The popup elements are draggable and fluidly resizable so you can arrange the interspace based on your screen resolution and visual preferences. 
+
+***
 
 **Portals**
 
@@ -33,10 +39,15 @@ Clicking on "livestream" or "text chat" button in the portal popup will open col
 
 One cannot however use multiple portals simultaneously, nor can one use the livestream from one portal, and a videoconference from a second portal in the interspace at the same time. The textchat window will always open to the channel for the open portal, but one can use the menu in the textchat popup to navigate to channels for other portals.
 
+***
+
 **Jitsi video chat**
 
-- **Chatiquette**
+- **Virtual Chatiquette**
 
+Please abide by [Video Conferencing Best Practices](https://www.google.com/url?q=https://uit.stanford.edu/videoconferencing/best-practices&sa=D&usd=2&usg=AOvVaw06KBcuZ83Nn15iI2LdHZJ_) to insure the best experience for the speaker, yourself, and your peers who are participating. Moderators will kick / ban attendees who violate community standards of behaviour.
+
+Since we are livestreaming the speakers to Youtube and Livepeer utilizing Open Broadcast Software, we request that those who join do so with their cameras turned on, and microphones muted, for that true meatspace conference feeling. If you want to interact with speakers live or merely want to give them an audience to look at and consent to your face / voice to be recorded and broadcast on Youtube, join the appropriate track at the appropriate time.
 
 - **Enter user name**
 
@@ -56,9 +67,16 @@ If you are experiencing quality issues, click on the "three vertical dots" icon 
 
 Whether you are a speaker or a participant, we suggest shutting down all programs running in the background, and to have only the interspace tab open in your browser while participating in an event. You'll be surprised at the improvement in the quality of your experience when everything else is not consuming your processor speed, bandwidth, and browser cache. 
 
+***
+
 **Livestreams**
+
 Livestreams for each portal can be viewed either in the resizable popup directly in interspace, or in an external tab. "View livestream" buttons in portal popups will open a livestream popup in the interspace. The "livestream" UI popup and the livestream link in the sidebar sitemap provide external links which will open in a new tab.
 
-* POAP Tokens
+***
 
-Help for Jitsi Videochat
+**POAP Tokens**
+
+To claim your POAP token paste your wallet address along with your role(s) at ETH Turin (speaker, staff, mentor, hacker, attendee) in the #claim-poap-token discord channel and you will receive a PM with a link to redeem.
+
+
